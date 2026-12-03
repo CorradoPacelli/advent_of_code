@@ -28,9 +28,9 @@ int main()
     std::vector<std::pair<int, int>> vec(ids_with_occurrences.begin(), ids_with_occurrences.end());
     std::sort(vec.begin(), vec.end(), [](const auto& a, const auto& b) {
         if (a.second == b.second){
-            return a.first > b.first;
+            return a.first < b.first;
         }
-        return a.second > b.second;
+        return a.second < b.second;
     });
 
     /*
